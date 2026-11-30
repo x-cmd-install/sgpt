@@ -47,12 +47,12 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-09-30 | 0 | 1 | 1 | 0 | 0 | 12 |
-| 90d | 2026-08-31 | 1 | 7 | 2 | 3 | 0 | 26 |
-| last180d | 2026-06-02 | 2 | 17 | 2 | 10 | 0 | 78 |
-| 360d | 2025-12-04 | 12 | 54 | 2 | 18 | 0 | 244 |
-| last720d | 2024-12-09 | 15 | 84 | 2 | 19 | 0 | 550 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-01 | 0 | 1 | 1 | 0 | 0 | 12 |
+| 90d | 2026-09-01 | 1 | 7 | 2 | 3 | 0 | 26 |
+| last180d | 2026-06-03 | 2 | 17 | 2 | 10 | 0 | 78 |
+| 360d | 2025-12-05 | 12 | 54 | 2 | 18 | 0 | 244 |
+| last720d | 2024-12-10 | 15 | 84 | 2 | 19 | 0 | 550 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:35:14Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:38:43Z._
