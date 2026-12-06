@@ -32,7 +32,7 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.21.3` (2026-09-03)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-05
 - **Assets in release**: 29
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 320 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1674
+- **Releases**: 62 · **Merged PRs**: 320 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-06 | 0 | 2 | 1 | 0 | 0 | 17 |
-| 90d | 2026-09-06 | 0 | 4 | 2 | 0 | 0 | 31 |
-| last180d | 2026-06-08 | 2 | 18 | 2 | 10 | 0 | 83 |
-| 360d | 2025-12-10 | 12 | 55 | 2 | 18 | 0 | 249 |
-| last720d | 2024-12-15 | 15 | 85 | 2 | 19 | 0 | 551 |
+| 30d | 2026-11-06 | 0 | 1 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-07 | 0 | 1 | 1 | 0 | 0 | 14 |
+| 90d | 2026-09-07 | 0 | 4 | 2 | 0 | 0 | 30 |
+| last180d | 2026-06-09 | 2 | 18 | 2 | 10 | 0 | 80 |
+| 360d | 2025-12-11 | 12 | 53 | 2 | 18 | 0 | 244 |
+| last720d | 2024-12-16 | 15 | 85 | 2 | 19 | 0 | 552 |
 
 ## Release assets
 
@@ -88,10 +88,6 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 | [sgpt_Windows_x86_64.zip](https://github.com/tbckr/sgpt/releases/download/v2.21.3/sgpt_Windows_x86_64.zip) | 8.3 MiB | `native/win/x64` |
 | [sgpt_Windows_x86_64.zip.sbom.json](https://github.com/tbckr/sgpt/releases/download/v2.21.3/sgpt_Windows_x86_64.zip.sbom.json) | 38.0 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/sgpt). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sgpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +97,4 @@ Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:47Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:58:58Z._
