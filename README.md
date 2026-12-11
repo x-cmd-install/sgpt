@@ -47,12 +47,12 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-11 | 0 | 1 | 1 | 0 | 0 | 15 |
-| 90d | 2026-09-11 | 0 | 4 | 2 | 0 | 0 | 31 |
-| last180d | 2026-06-13 | 2 | 18 | 2 | 10 | 0 | 81 |
-| 360d | 2025-12-15 | 12 | 53 | 2 | 18 | 0 | 245 |
-| last720d | 2024-12-20 | 15 | 85 | 2 | 19 | 0 | 551 |
+| 30d | 2026-11-11 | 0 | 1 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-12 | 0 | 1 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-12 | 0 | 4 | 2 | 0 | 0 | 31 |
+| last180d | 2026-06-14 | 2 | 18 | 2 | 10 | 0 | 81 |
+| 360d | 2025-12-16 | 12 | 53 | 2 | 18 | 0 | 245 |
+| last720d | 2024-12-21 | 15 | 85 | 2 | 19 | 0 | 548 |
 
 ## Release assets
 
@@ -88,6 +88,10 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 | [sgpt_Windows_x86_64.zip](https://github.com/tbckr/sgpt/releases/download/v2.21.3/sgpt_Windows_x86_64.zip) | 8.3 MiB | `native/win/x64` |
 | [sgpt_Windows_x86_64.zip.sbom.json](https://github.com/tbckr/sgpt/releases/download/v2.21.3/sgpt_Windows_x86_64.zip.sbom.json) | 38.0 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/sgpt). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sgpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +101,4 @@ Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:54:01Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:15:23Z._
