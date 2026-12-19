@@ -32,27 +32,27 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.21.3` (2026-09-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-18
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 461 · **Forks**: 34 · **Open issues**: 70 · **Contributors**: 7
+- **Stars**: 462 · **Forks**: 34 · **Open issues**: 70 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 320 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1676
+- **Releases**: 62 · **Merged PRs**: 320 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 1 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-19 | 0 | 1 | 1 | 0 | 0 | 14 |
-| 90d | 2026-09-19 | 0 | 2 | 1 | 0 | 0 | 27 |
-| last180d | 2026-06-21 | 2 | 17 | 2 | 10 | 0 | 79 |
-| 360d | 2025-12-23 | 12 | 53 | 2 | 18 | 0 | 242 |
-| last720d | 2024-12-28 | 15 | 85 | 2 | 19 | 0 | 542 |
+| 30d | 2026-11-19 | 0 | 1 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-20 | 0 | 1 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-20 | 0 | 2 | 1 | 0 | 0 | 28 |
+| last180d | 2026-06-22 | 2 | 17 | 2 | 10 | 0 | 80 |
+| 360d | 2025-12-24 | 12 | 53 | 2 | 18 | 0 | 243 |
+| last720d | 2024-12-29 | 15 | 85 | 2 | 19 | 0 | 543 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:38Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:19:57Z._
