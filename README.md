@@ -41,18 +41,18 @@ Total: **5,868** lines of code across **48** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 320 · **Open PRs**: 3 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1685
+- **Releases**: 62 · **Merged PRs**: 321 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 1 · **Commits**: 1686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 11 |
-| last60d | 2026-11-02 | 0 | 1 | 1 | 0 | 0 | 20 |
-| 90d | 2026-10-03 | 0 | 2 | 2 | 0 | 0 | 28 |
-| last180d | 2026-07-05 | 2 | 17 | 3 | 10 | 0 | 77 |
-| 360d | 2026-01-06 | 12 | 53 | 3 | 18 | 0 | 246 |
-| last720d | 2025-01-11 | 15 | 84 | 3 | 19 | 0 | 546 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 0 | 12 |
+| last60d | 2026-11-03 | 0 | 2 | 0 | 0 | 0 | 21 |
+| 90d | 2026-10-04 | 0 | 3 | 1 | 0 | 0 | 29 |
+| last180d | 2026-07-06 | 2 | 18 | 2 | 10 | 0 | 78 |
+| 360d | 2026-01-07 | 12 | 54 | 2 | 18 | 0 | 247 |
+| last720d | 2025-01-12 | 15 | 85 | 2 | 19 | 0 | 547 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for sgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:02:06Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:32:28Z._
